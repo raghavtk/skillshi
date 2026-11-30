@@ -3,7 +3,7 @@
 This collection contains personal adaptations of the projects below. Each skill links its specific sources and includes the applicable upstream license notices in its own `LICENSE` file, so the notices stay with the skill when it is copied or installed separately. The previously included upstream license texts were rechecked on November 4, 2026. Jane Street's notice was checked on November 10, 2026.
 
 - Lauren Tan (poteto), pstack: [MIT license](https://github.com/cursor/plugins/blob/main/pstack/LICENSE). Applies to architect, blast-radius, how, why, teach, prose-writing, unslop, principle-foundational-thinking, principle-explain-the-number, principle-test-behavior-not-implementation, and the design and ownership guidance in improve-codebase-architecture.
-- Matt Pocock, skills: [MIT license](https://github.com/mattpocock/skills/blob/main/LICENSE). Applies to code-review and improve-codebase-architecture.
+- Matt Pocock, skills: [MIT license](https://github.com/mattpocock/skills/blob/main/LICENSE). Applies to code-review, improve-codebase-architecture, and writing-for-agents.
 - Kun Chen, no-mistakes: [MIT license](https://github.com/kunchenguid/no-mistakes/blob/main/LICENSE). Applies to testing-conventions.
 - Jane Street Group, LLC, agent_skills: [MIT license](https://github.com/janestreet/agent_skills/blob/master/LICENSE.md). Applies to tutor. Its code-explanation guidance also draws on Lauren Tan's pstack teach skill, so tutor includes both upstream notices.
 - Anthropic, frontend-design. The [Apache 2.0 license](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) applies to the visual design guidance in frontend-design.

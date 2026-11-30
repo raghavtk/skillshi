@@ -36,6 +36,7 @@ Most of these started with someone else's work. I've adapted them to fit how I l
 
 - [prose-writing](skills/prose-writing/SKILL.md) helps draft and revise technical explanations and documentation.
 - [unslop](skills/unslop/SKILL.md) edits out formulaic writing while preserving the meaning, voice, and useful caveats.
+- [writing-for-agents](skills/writing-for-agents/SKILL.md) helps write skills and agent instructions with clear triggers, scope, and completion criteria.
 
 ## Using a skill
 
@@ -70,7 +71,7 @@ Much of what I like about these skills came from:
 - **Next Level Builder** provided the prioritized UX guidance adapted in ui-ux-helpers. [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 - **Lauren Tan (poteto)** and [pstack](https://github.com/cursor/plugins/tree/main/pstack): architect, blast-radius, how, why, teach, prose-writing, unslop, and the three principle skills. Prose-writing draws on pstack's technical-writing and unslop skills. The design and ownership guidance in improve-codebase-architecture also draws on pstack's architect and foundational thinking skills.
-- **Matt Pocock** and his [skills collection](https://github.com/mattpocock/skills): code-review and improve-codebase-architecture. I also looked at his teach skill; the version here keeps the narrower focus on explaining code rather than creating a learning workspace.
+- **Matt Pocock** and his [skills collection](https://github.com/mattpocock/skills): code-review, improve-codebase-architecture, and [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md). I also looked at his teach skill; the version here keeps the narrower focus on explaining code rather than creating a learning workspace.
 - **Kun Chen** and [no-mistakes](https://github.com/kunchenguid/no-mistakes): testing-conventions, adapted from that project's testing guidance.
 - **Jane Street** and [socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor): tutor, combining its interactive learning workflow with code-grounded explanation practices from Lauren Tan's pstack teach skill.
 
