@@ -15,6 +15,10 @@ Most of these started with someone else's work. I've adapted them to fit how I l
 - [teach](skills/teach/SKILL.md) brings the mechanics and rationale together in a plain explanation.
 - [tutor](skills/tutor/SKILL.md) builds deeper understanding through guided questions, practical exercises, review, and assessment. It also works for topics beyond code.
 
+### Clarifying requests
+
+- [in-your-own-words](skills/in-your-own-words/SKILL.md) reads a long brain dump or dictated prompt back in plain words, with the goal, the definition of done, and a few defaulted questions, before any work starts.
+
 ### Designing and reviewing changes
 
 - [frontend-design](skills/frontend-design/SKILL.md) builds distinctive interfaces with a focused Quickdraw tier and a deeper Art Director tier, including interaction and motion guidance.
@@ -70,7 +74,7 @@ Much of what I like about these skills came from:
 - **Leonxlnx**, **Paul Bakaus**, **Adam Wathan**, and **Steve Schoger** informed landing-page-design. [Design Taste](https://github.com/Leonxlnx/taste-skill) · [Impeccable](https://github.com/pbakaus/impeccable) · [Refactoring UI](https://refactoringui.com/)
 - **Next Level Builder** provided the prioritized UX guidance adapted in ui-ux-helpers. [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-- **Lauren Tan (poteto)** and [pstack](https://github.com/cursor/plugins/tree/main/pstack): architect, blast-radius, how, why, teach, prose-writing, unslop, and the three principle skills. Prose-writing draws on pstack's technical-writing and unslop skills. The design and ownership guidance in improve-codebase-architecture also draws on pstack's architect and foundational thinking skills.
+- **Lauren Tan (poteto)** and [pstack](https://github.com/cursor/plugins/tree/main/pstack): architect, blast-radius, how, why, teach, prose-writing, unslop, in-your-own-words, and the three principle skills. Prose-writing draws on pstack's technical-writing and unslop skills. The design and ownership guidance in improve-codebase-architecture also draws on pstack's architect and foundational thinking skills.
 - **Matt Pocock** and his [skills collection](https://github.com/mattpocock/skills): code-review, improve-codebase-architecture, and [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md). I also looked at his teach skill; the version here keeps the narrower focus on explaining code rather than creating a learning workspace.
 - **Kun Chen** and [no-mistakes](https://github.com/kunchenguid/no-mistakes): testing-conventions, adapted from that project's testing guidance.
 - **Jane Street** and [socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor): tutor, combining its interactive learning workflow with code-grounded explanation practices from Lauren Tan's pstack teach skill.
