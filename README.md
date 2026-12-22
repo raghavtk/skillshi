@@ -38,6 +38,7 @@ Most of these started with someone else's work. I've adapted them to fit how I l
 
 ### Writing
 
+- [documentation-and-adrs](skills/documentation-and-adrs/SKILL.md) records expensive-to-reverse decisions as ADRs and checks whether a doc still matches the code it describes.
 - [prose-writing](skills/prose-writing/SKILL.md) helps draft and revise technical explanations and documentation.
 - [unslop](skills/unslop/SKILL.md) edits out formulaic writing while preserving the meaning, voice, and useful caveats.
 - [writing-for-agents](skills/writing-for-agents/SKILL.md) helps write skills and agent instructions with clear triggers, scope, and completion criteria.
@@ -76,6 +77,7 @@ Much of what I like about these skills came from:
 
 - **Lauren Tan (poteto)** and [pstack](https://github.com/cursor/plugins/tree/main/pstack): architect, blast-radius, how, why, teach, prose-writing, unslop, in-your-own-words, and the three principle skills. Prose-writing draws on pstack's technical-writing and unslop skills. The design and ownership guidance in improve-codebase-architecture also draws on pstack's architect and foundational thinking skills.
 - **Matt Pocock** and his [skills collection](https://github.com/mattpocock/skills): code-review, improve-codebase-architecture, and [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md). I also looked at his teach skill; the version here keeps the narrower focus on explaining code rather than creating a learning workspace.
+- **Addy Osmani** and his [agent-skills](https://github.com/addyosmani/agent-skills): [documentation-and-adrs](https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs). The version here keeps only the ADR and stale-doc guidance, and checks a doc's claims against the code instead of relying on commit order.
 - **Kun Chen** and [no-mistakes](https://github.com/kunchenguid/no-mistakes): testing-conventions, adapted from that project's testing guidance.
 - **Jane Street** and [socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor): tutor, combining its interactive learning workflow with code-grounded explanation practices from Lauren Tan's pstack teach skill.
 
